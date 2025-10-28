@@ -13,5 +13,6 @@ class Grass:
             self.image.draw(self.x, self.y-20)
         else:
             self.image.draw(self.x, self.y)
+
     def update(self):
         pass
