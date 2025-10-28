@@ -1,6 +1,6 @@
 #world 0 : 가장 밑에
 #world 1 : 그 위에
-world = [[],[]]
+world = [[],[],[]]
 
 # 월드에 객체 추가
 def add_object(o, depth = 1):
